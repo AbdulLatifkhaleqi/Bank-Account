@@ -113,7 +113,7 @@ function Signup() {
           </form>
           <div className="w-full text-gray-600 flex gap-0.5 items-center justify-center">
             <p>Have an account ? </p>
-            <a href="/signin" className="text-blue-700  cursor-pointer">
+            <a href="/" className="text-blue-700  cursor-pointer">
               Sign in
             </a>
           </div>
