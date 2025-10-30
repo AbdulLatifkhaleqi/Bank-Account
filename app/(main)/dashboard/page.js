@@ -1,9 +1,9 @@
 "use client";
 import React, { useState } from "react";
 import { MdMenu } from "react-icons/md";
-import Card from "../components/Card";
-import { data } from "../data/data";
-import SidebarMobile from "../components/SidebarMobile";
+import Card from "../../components/Card";
+import { data } from "../../data/data";
+import SidebarMobile from "../../components/SidebarMobile";
 
 function App() {
   const [showMenu, setShowMenu] = useState(true);

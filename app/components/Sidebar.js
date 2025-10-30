@@ -21,16 +21,16 @@ function Sidebar() {
       </div>
       <a
         className={`flex ${
-          path === "/" ? "bg-blue-900 text-white" : ""
+          path === "/dashboard" ? "bg-blue-900 text-white" : ""
         } items-start px-3 w-full text-black hover:bg-blue-200  rounded-[4px]  py-1 justify-start gap-2`}
-        href="/"
+        href="/dashboard"
       >
         <img
           className="w-[30px] z-10  h-[30px]"
           src="/icons/home.svg"
           alt="home-icon"
         />
-        <h1 className="font-medium text-xl"> Home</h1>
+        <h1 className="font-medium text-xl"> Dashboard</h1>
       </a>
       <a
         className={`flex ${

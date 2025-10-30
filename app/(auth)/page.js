@@ -1,7 +1,14 @@
+"use client";
 import Logo from "@/app/components/Logo";
+import { redirect } from "next/navigation";
 import React from "react";
 
 function Signin() {
+  const handleLogin = (e) => {
+    e.preventDefault();
+
+    redirect("/dashboard");
+  };
   return (
     <div className="w-full h-screen  flex items-center justify-center">
       <div className="w-[25rem] max-sm:w-full px-[1.2rem] py-2 flex flex-col justify-center gap-[1.2rem] items-start">
@@ -32,7 +39,9 @@ function Signin() {
                 name="password"
               />
             </div>
-            <button className="Btn">Login</button>
+            <button onClick={handleLogin} className="Btn">
+              Login
+            </button>
           </form>
           <div className="w-full text-gray-600 flex gap-0.5 items-center justify-center">
             <p>Don't have an account? </p>
